@@ -1,5 +1,5 @@
 ***
-* Title: NASA-ESA WebWorldWind;Support for WFS Project
+##  NASA-ESA WebWorldWind;Support for WFS Project
 * Author : Garima Natani
 * Mentor 1 : Jakub Balhar
 * Mentor 2 : Gabriele Prestifilippo
@@ -18,10 +18,10 @@ Web WorldWind is a free, open-source virtual globe for web pages. Written in Jav
 Web World wind provides facility to display and interact with data. It provides interactive features such as shapes and paths, as well as standard protocols developed by the OGC (Web Coverage Service, Web Map Service).  Before GSoC 2018, Web Feature Service and its operations are not supported.
 
 ## The addition that my project brought to the software. 
-With the Code that I created, now it is possible to use get feature and transaction operations of web feature service
-Vector Layer features after selecting feature from the list can be displayed on the 3D Globe
-With the code that I created Web Feature Service, Get capability and Get Feature, Transaction operation request and response parsing can be done for version for 1.0.0,1.1.0 and 2.0.0
- Creation, Updating and deletion operation of the Features can be done on providing shapes.
+* With the code that I created Web Feature Service, Get capability  request and response parsing can be done for version for 1.0.0, 1.1.0 and 2.0.0
+* With the Code that I created, now it is possible to use get feature and transaction operations of web feature service
+* Vector Layer features after selecting feature from the list can be displayed on the 3D Globe
+* Creation, updating and deletion operation of the Transaction operation request xml can be created on providing shapes, schema and feature type as input.
 
 ## Changes through this project:
 Following classes are created
@@ -52,6 +52,11 @@ Following classes are created
 * [Wfs GetFeature Response2](https://github.com/GarimaNatani/WebWorldWind/blob/develop/test/ogc/wfs/wfsGetFeatureMember.xml)
 * [Wfs GetFeature Response3](https://github.com/GarimaNatani/WebWorldWind/blob/develop/test/ogc/wfs/wfsGetFeatureMemberMultiSurface.xml)
 * [Transaction Response](https://github.com/GarimaNatani/WebWorldWind/blob/develop/test/ogc/wfs/wfsTransactionAll.xml)
+
+
+### Link to commit history
+All the changes made by me during GSoC 2017 can be followed through the below link, which redirects to commit history. [Commit History](https://github.com/GarimaNatani/WebWorldWind/commits/develop)
+### Link to [Wiki](https://wiki.osgeo.org/wiki/GSoC_2018_NASA-ESA_WebWorldWind_Support_for_WFS_Format) and [Repository](https://github.com/GarimaNatani/WebWorldWind)
 
 ## What Left
 Classes are created that can create a request by passing shape as the object. Classes that take direct input from input from the globe can be added
