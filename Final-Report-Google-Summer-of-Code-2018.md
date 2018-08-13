@@ -1,4 +1,3 @@
-***
 ##  NASA-ESA WebWorldWind;Support for WFS Project
 * Author : Garima Natani
 * Mentor 1 : Jakub Balhar
