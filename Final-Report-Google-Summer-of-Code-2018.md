@@ -41,9 +41,9 @@ Following classes are created
 
 ### Below files are also updated  
 * [WorldWindow.js](https://github.com/GarimaNatani/WebWorldWind/blob/develop/src/WorldWindow.js)
-* [karma.conf.js](https://github.com/GarimaNatani/WebWorldWind/blob/develop/karma.conf.js)
+* [karma.conf.js](https://github.com/GarimaNatani/WebWorldWind/blob/develop/karma.conf.js) (for configuration update)
 
-### Below are sample test xmls
+### Below are sample xmls used for testing
 * [GetCapabilities response(1.0.0)](https://github.com/GarimaNatani/WebWorldWind/blob/develop/test/ogc/wfs/wfs100GetCapabilities.xml)
 * [GetCapabilities response(1.1.0)](https://github.com/GarimaNatani/WebWorldWind/blob/develop/test/ogc/wfs/wfs110GetCapabilities.xml)
 * [GetCapabilities response(2.0.0)](https://github.com/GarimaNatani/WebWorldWind/blob/develop/test/ogc/wfs/wfs201GetCapabilities.xml)
