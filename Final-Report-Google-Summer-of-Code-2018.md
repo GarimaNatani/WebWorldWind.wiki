@@ -18,10 +18,11 @@ Web WorldWind is a free, open-source virtual globe for web pages. Written in Jav
 Web World wind provides facility to display and interact with data. It provides interactive features such as shapes and paths, as well as standard protocols developed by the OGC (Web Coverage Service, Web Map Service).  Before GSoC 2018, Web Feature Service and its operations are not supported.
 
 ## The addition that my project brought to the software. 
-* With the code that I created Web Feature Service, Get capability  request and response parsing can be done for version for 1.0.0, 1.1.0 and 2.0.0
-* With the Code that I created, now it is possible to use get feature and transaction operations of web feature service
-* Vector Layer features after selecting feature from the list can be displayed on the 3D Globe
-* Creation, updating and deletion operation of the Transaction operation request xml can be created on providing shapes, schema and feature type as input.
+* With the code that I created, 'Get Capability' operation request and response parsing of Web Feature Service can be done for versions 1.0.0, 1.1.0 and 2.0.0 
+* With the Code that I created, now it is possible to use 'Get Feature' and 'Transaction' operations of Web Feature Service, as request/response parsing is done
+* After selecting feature from the feature list, Vector Layer features can be displayed on the 3D Globe or map.
+* Creation, updation and deletion operation of the Transaction operation request xml can be created on providing shapes, schema and feature type as input.
+
 
 ## Changes through this project:
 Following classes are created
