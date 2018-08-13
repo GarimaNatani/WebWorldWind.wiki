@@ -14,7 +14,7 @@ In this project, classes are created which supports Web Feature Service[WFS] ope
 ## The state of the art before GSoC2018
 Web WorldWind is a free, open-source virtual globe for web pages. Written in JavaScript, Web WorldWind enables web page and application builders to quickly create interactive visualizations of geographic information on an interactive 3D globe or 2D map. Web WorldWind provides an API that enables JavaScript programs to control every detail of visualization and interaction. This can be Used to embed a globe in a web page or create various application. Web WorldWind runs on all major operating systems, desktop and mobile devices, and web browsers.
 
-Web World wind provides facility to display and interact with data. It provides interactive features such as shapes and paths, as well as standard protocols developed by the OGC (Web Coverage Service, Web Map Service).  Before GSoC 2018, Web Feature Service and its operations was not supported.
+Web World wind provides facility to display and interact with data. It provides interactive features such as shapes and paths, as well as standard protocols developed by the OGC (Web Coverage Service, Web Map Service).  Before GSoC 2018, Web Feature Service and its operations were not supported.
 
 ## The addition that my project brought to the software. 
 * With the code that I created, 'Get Capability' operation request and response parsing of Web Feature Service can be done for versions 1.0.0, 1.1.0 and 2.0.0 
@@ -56,7 +56,7 @@ Following classes are created
 All the changes made by me during GSoC 2018 can be followed through the below link, which redirects to commit history. [Commit History](https://github.com/GarimaNatani/WebWorldWind/commits/develop)
 ### Link to [Wiki](https://wiki.osgeo.org/wiki/GSoC_2018_NASA-ESA_WebWorldWind_Support_for_WFS_Format) and [Repository](https://github.com/GarimaNatani/WebWorldWind)
 
-## What Left
+## What Left?
 Classes are created that can create a request by passing shape as the object. To improve functionality shape object can be passed by drawing shape on the globe.
 
 ## Future Scope:
